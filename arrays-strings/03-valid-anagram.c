@@ -1,0 +1,36 @@
+#include <stdio.h>
+#include <stdbool.h>
+#include <string.h>
+
+bool isAnagram(char* s, char* t) {
+    if (strlen(s) != strlen(t)) {
+        return false;
+    }
+
+    int count[26] = {0};
+
+    for (int i = 0; s[i] != '\0'; i++) {
+        count[s[i] - 'a']++;
+        count[t[i] - 'a']--;
+    }
+
+    for (int i = 0; i < 26; i++) {
+        if (count[i] != 0) {
+            return false;
+        }
+    }
+    return true;
+}
+
+int main() {
+    // Test 1: typical case
+    printf("Test 1: %s (expected true)\n", isAnagram("anagram", "nagaram") ? "true" : "false");
+
+    // Test 2: edge case (different lengths)
+    printf("Test 2: %s (expected false)\n", isAnagram("a", "ab") ? "true" : "false");
+
+    // Test 3: same length, different letters
+    printf("Test 3: %s (expected false)\n", isAnagram("rat", "car") ? "true" : "false");
+
+    return 0;
+}
