@@ -9,4 +9,5 @@
 | 08/12 | Longest Common Prefix | Strings | Easy |  Solved | 30 min |
 | 08/12 | Binary Search | Algorithms | Easy | Solved | 30 min |
 | 08/12 | Move Zeroes | Algorithms | Easy | Solved | 25 min |
-| 08/12 | Valid Parentheses | Stack | Easy | Solved | 25 min
+| 08/12 | Valid Parentheses | Stack | Easy | Solved | 25 min|
+| 08/12 | Reverse Linked Lists | Linked Lists | Medium | Solved | 30 min |
